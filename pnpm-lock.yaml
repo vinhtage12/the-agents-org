@@ -2961,26 +2961,26 @@ packages:
     resolution: {integrity: sha512-xF4A3d/ZyX2LJWeQZREZQw+qFX4TGQ8bGVP97OLRt6sPO6T0TNHBFTuRHOJh7RNmYOBmQ9MHxpolD9bXihpuVA==}
 
   '@truyenmoinhu/biome-config@1.1.3':
-    resolution: {integrity: sha512-a7PoHUVnPu49Prmmy3Jnv5xGRKHluj6e1xqaus+S5UQ14dISuWEwYfM2eZyBJKhfE3mo4DtEA5heV9/CJp0LkQ==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/biome-config/1.1.3/6ce1b0e3fa9638cfd7bfcff650d3665a4e033c70}
+    resolution: {integrity: sha512-a7PoHUVnPu49Prmmy3Jnv5xGRKHluj6e1xqaus+S5UQ14dISuWEwYfM2eZyBJKhfE3mo4DtEA5heV9/CJp0LkQ==, tarball: https://npm.pkg.github.com/download/@beakspoke/biome-config/1.1.3/6ce1b0e3fa9638cfd7bfcff650d3665a4e033c70}
     peerDependencies:
       '@biomejs/biome': ^2.4.2
 
   '@truyenmoinhu/form@0.1.1-canary.2':
-    resolution: {integrity: sha512-X/82iwC1UKLTazoxcTSjNwL17DlHYXo9XgdGMe5hFYj1qK3wiRqAnhqGEG6E7QXkbLy2GDHf5bEqhcWnxsVFXw==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/form/0.1.1-canary.2/b07a8963e10e895ec12515bb5d20681d5732349e}
+    resolution: {integrity: sha512-X/82iwC1UKLTazoxcTSjNwL17DlHYXo9XgdGMe5hFYj1qK3wiRqAnhqGEG6E7QXkbLy2GDHf5bEqhcWnxsVFXw==, tarball: https://npm.pkg.github.com/download/@beakspoke/form/0.1.1-canary.2/b07a8963e10e895ec12515bb5d20681d5732349e}
     engines: {node: '>=20'}
     peerDependencies:
       react: ^19.2.3
       react-dom: ^19.2.3
 
   '@truyenmoinhu/hooks@0.1.1-canary.3':
-    resolution: {integrity: sha512-e1NUueIn3FNVH9zP0zyBXu5RqOfgQm6VK6lQh38HUpEhaTALpvAiy9FCUrpfAzLbFY2C08tTfo3AmMGKhRuHZw==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/hooks/0.1.1-canary.3/8341566f7243d3017d71ab2fdcf8e2540058b889}
+    resolution: {integrity: sha512-e1NUueIn3FNVH9zP0zyBXu5RqOfgQm6VK6lQh38HUpEhaTALpvAiy9FCUrpfAzLbFY2C08tTfo3AmMGKhRuHZw==, tarball: https://npm.pkg.github.com/download/@beakspoke/hooks/0.1.1-canary.3/8341566f7243d3017d71ab2fdcf8e2540058b889}
     engines: {node: '>=20'}
     peerDependencies:
       react: ^19.2.3
       react-dom: ^19.2.3
 
   '@truyenmoinhu/query@0.1.2-canary.7':
-    resolution: {integrity: sha512-oahJhL9VKpdrPPVidr1tH1E+qIH95EDTb10fxYiyRZVH8oVSq0m7CPl+eXA7O7W9QWy25Z/CNT+P5wIZniMx3g==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/query/0.1.2-canary.7/e4d98bcc9239b62d264bc39d1b55927baf956b0a}
+    resolution: {integrity: sha512-oahJhL9VKpdrPPVidr1tH1E+qIH95EDTb10fxYiyRZVH8oVSq0m7CPl+eXA7O7W9QWy25Z/CNT+P5wIZniMx3g==, tarball: https://npm.pkg.github.com/download/@beakspoke/query/0.1.2-canary.7/e4d98bcc9239b62d264bc39d1b55927baf956b0a}
     engines: {node: '>=20'}
     peerDependencies:
       '@tanstack/react-query': ^5.90.16
@@ -2988,7 +2988,7 @@ packages:
       react: ^19.2.3
 
   '@truyenmoinhu/table@0.1.0-canary.4':
-    resolution: {integrity: sha512-jrQNCefq2ZOnQz1NloMHfiU6ijxL7+GBK9saVH/h9XUB/7UlqdnvyvolLfNZhcnyfE72ckKwYCiSu09da/Lucg==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/table/0.1.0-canary.4/0f9edccbbc78aa4344e925efca1928daa6436245}
+    resolution: {integrity: sha512-jrQNCefq2ZOnQz1NloMHfiU6ijxL7+GBK9saVH/h9XUB/7UlqdnvyvolLfNZhcnyfE72ckKwYCiSu09da/Lucg==, tarball: https://npm.pkg.github.com/download/@beakspoke/table/0.1.0-canary.4/0f9edccbbc78aa4344e925efca1928daa6436245}
     engines: {node: '>=20'}
     peerDependencies:
       '@truyenmoinhu/hooks': 0.1.1-canary.3
@@ -3000,10 +3000,10 @@ packages:
       react-dom: ^19.2.0
 
   '@truyenmoinhu/ts-config@0.1.3':
-    resolution: {integrity: sha512-pz5JRrQ4cnN6IVkOzqVi5MxEiQ82cdGw/kgrUVehog9Il+CLQsZcNQsXWYcPWTxLn6CcX6xlxmOsDkgBAnZ5iQ==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/ts-config/0.1.3/56c897090599dea094e4a5bd9643e9e5ff4d220e}
+    resolution: {integrity: sha512-pz5JRrQ4cnN6IVkOzqVi5MxEiQ82cdGw/kgrUVehog9Il+CLQsZcNQsXWYcPWTxLn6CcX6xlxmOsDkgBAnZ5iQ==, tarball: https://npm.pkg.github.com/download/@beakspoke/ts-config/0.1.3/56c897090599dea094e4a5bd9643e9e5ff4d220e}
 
   '@truyenmoinhu/uikit@0.1.0-canary.27':
-    resolution: {integrity: sha512-TlfTjtSc0YZi7ilve55fEIgQD2W9Zmwz3CLljvUGDeRxQdXnzelcdawGfv7VPGWfseLymX8RwmgRkxEHt8wCsQ==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/uikit/0.1.0-canary.27/0aac742dffb01e392ee5a91215d041f6c76cda12}
+    resolution: {integrity: sha512-TlfTjtSc0YZi7ilve55fEIgQD2W9Zmwz3CLljvUGDeRxQdXnzelcdawGfv7VPGWfseLymX8RwmgRkxEHt8wCsQ==, tarball: https://npm.pkg.github.com/download/@beakspoke/uikit/0.1.0-canary.27/0aac742dffb01e392ee5a91215d041f6c76cda12}
     engines: {node: '>=20'}
     peerDependencies:
       '@truyenmoinhu/hooks': 0.1.1-canary.3
@@ -3013,7 +3013,7 @@ packages:
       react: ^19.2.3
 
   '@truyenmoinhu/utils@0.1.0-canary.4':
-    resolution: {integrity: sha512-WQGhSUqn0suR2AoT/TjhsH0nAfENssRrS591mouvXhmlcbxLA2KD7OAPs77W9u6IxzQDeJ2FVRaASu4RqHIJxQ==, tarball: https://npm.pkg.github.com/download/@truyenmoinhu/utils/0.1.0-canary.4/16ba3095696f31ba83fd65b064350ad70aa4affc}
+    resolution: {integrity: sha512-WQGhSUqn0suR2AoT/TjhsH0nAfENssRrS591mouvXhmlcbxLA2KD7OAPs77W9u6IxzQDeJ2FVRaASu4RqHIJxQ==, tarball: https://npm.pkg.github.com/download/@beakspoke/utils/0.1.0-canary.4/16ba3095696f31ba83fd65b064350ad70aa4affc}
     engines: {node: '>=20'}
 
   '@tsconfig/node10@1.0.13':
